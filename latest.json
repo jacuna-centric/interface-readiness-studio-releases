@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.1",
-  "releasedAt": "2026-12-11T22:42:28.975999Z",
-  "releaseNotesUrl": "https://github.com/jacuna-centric/interface-readiness-studio-releases/releases/tag/v2026.12.1",
+  "version": "2026.12.2",
+  "releasedAt": "2026-12-11T23:45:15.063225Z",
+  "releaseNotesUrl": "https://github.com/jacuna-centric/interface-readiness-studio-releases/releases/tag/v2026.12.2",
   "assets": {
     "macos-arm64": {
-      "fileName": "Interface-Readiness-Studio-2026.12.1-macOS-arm64.pkg",
-      "downloadUrl": "https://github.com/jacuna-centric/interface-readiness-studio-releases/releases/download/v2026.12.1/Interface-Readiness-Studio-2026.12.1-macOS-arm64.pkg",
-      "sha256": "391d73630f3df977d9f1460a12e7c9caea42e75345606ad1b8a98ff76659309c",
-      "sizeBytes": 135737673
+      "fileName": "Interface-Readiness-Studio-2026.12.2-macOS-arm64.pkg",
+      "downloadUrl": "https://github.com/jacuna-centric/interface-readiness-studio-releases/releases/download/v2026.12.2/Interface-Readiness-Studio-2026.12.2-macOS-arm64.pkg",
+      "sha256": "5d0b8d4340bb7fab4ec286d8d1adadf6d20c5af72aa4e6681f7f1c30aa46165f",
+      "sizeBytes": 135965344
     },
     "windows-x64": {
-      "fileName": "Interface-Readiness-Studio-2026.12.1-Windows-x64.exe",
-      "downloadUrl": "https://github.com/jacuna-centric/interface-readiness-studio-releases/releases/download/v2026.12.1/Interface-Readiness-Studio-2026.12.1-Windows-x64.exe",
-      "sha256": "1e3c665f8977dba8dcf91de96fc9c8df0770fc3d97b2d24b843792b976145eb0",
-      "sizeBytes": 118978214
+      "fileName": "Interface-Readiness-Studio-2026.12.2-Windows-x64.exe",
+      "downloadUrl": "https://github.com/jacuna-centric/interface-readiness-studio-releases/releases/download/v2026.12.2/Interface-Readiness-Studio-2026.12.2-Windows-x64.exe",
+      "sha256": "65fc30ea9efe65919d796700ecd398b327357f6b7939b13573a897c01bc85925",
+      "sizeBytes": 118977598
     }
   }
 }
