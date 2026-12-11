@@ -28,4 +28,4 @@ or credentials.
 
 ## Support
 
-Contact your Centric Software delivery or implementation team for support.
+Contact John Acuna or Oleg Seleznev for support.
